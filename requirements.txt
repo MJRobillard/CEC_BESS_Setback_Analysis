@@ -4,3 +4,8 @@ playwright
 pymupdf
 requests-cache
 trafilatura
+pandas
+matplotlib
+seaborn
+geopandas
+jupyter
