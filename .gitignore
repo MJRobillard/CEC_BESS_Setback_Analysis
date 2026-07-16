@@ -1,0 +1,10 @@
+.bess_http_cache.sqlite
+.bess_http_cache.sqlite-shm
+.bess_http_cache.sqlite-wal
+__pycache__/
+.specstory/
+.vscode/
+.env
+run.log
+*.bak
+.ipynb_checkpoints/

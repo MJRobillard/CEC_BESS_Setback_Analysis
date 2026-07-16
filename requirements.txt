@@ -1,0 +1,6 @@
+google-genai
+openai
+playwright
+pymupdf
+requests-cache
+trafilatura
